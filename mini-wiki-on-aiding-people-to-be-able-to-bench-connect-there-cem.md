@@ -2,4 +2,4 @@ this wiki is aid people connecting there cem  on bench , i will be adding furthe
 
 the first cem below is a P3 CEM connection plan.
 
-![](<img src="https://i.ibb.co/Xk8SxxN/VOLVO-P3-CEM-CONNECTION-PLAN.jpg" alt="VOLVO-P3-CEM-CONNECTION-PLAN" border="0">)
+![](<a href="https://ibb.co/rfs422T"><img src="https://i.ibb.co/Xk8SxxN/VOLVO-P3-CEM-CONNECTION-PLAN.jpg" alt="VOLVO-P3-CEM-CONNECTION-PLAN" border="0"></a>)
